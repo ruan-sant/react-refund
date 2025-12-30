@@ -9,12 +9,12 @@ import { Refund } from '../pages/Refund'
 export function ManagerRoutes() {
   return (
     <Routes>
-      <Route path='/' element={<AppLayout />}>
+      <Route path="/" element={<AppLayout />}>
         <Route index element={<Dashboard />} />
-        <Route path='/refund/:id' element={<Refund />} />
+        <Route path="/refund/:id" element={<Refund />} />
       </Route>
 
-      <Route path='*' element={<NotFound />} />
+      <Route path="*" element={<NotFound />} />
     </Routes>
   )
 }

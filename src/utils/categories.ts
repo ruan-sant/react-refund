@@ -1,17 +1,17 @@
-import accomodationSvg from '../assets/icons/accommodation.svg'
+import accommodationSvg from '../assets/icons/accommodation.svg'
 import transportSvg from '../assets/icons/transport.svg'
 import servicesSvg from '../assets/icons/services.svg'
 import othersSvg from '../assets/icons/others.svg'
 import foodSvg from '../assets/icons/food.svg'
 
-export const categories = {
+export const CATEGORIES = {
   food: {
     name: 'Alimentação',
     icon: foodSvg,
   },
-  accomodation: {
+  accommodation: {
     name: 'Hospedagem',
-    icon: accomodationSvg,
+    icon: accommodationSvg,
   },
   transport: {
     name: 'Transporte',
@@ -27,4 +27,6 @@ export const categories = {
   },
 }
 
-export const categories_keys = Object.keys(categories) as Array<keyof typeof categories>
+export const categories_keys = Object.keys(CATEGORIES) as Array<
+  keyof typeof CATEGORIES
+>

@@ -1,21 +1,15 @@
-import { BrowserRouter } from "react-router"
+import { BrowserRouter } from 'react-router'
 
 import { Loading } from '../components/Loading'
 
-import { AuthRoutes } from "./AuthRoutes"
-import { EmployeeRoutes } from "./EmployeeRoutes"
-import { ManagerRoutes } from "./ManagerRoutes"
-
-const isLoading = false
-
-const session = {
-  user: {
-    role: '',
-  },
-}
-
+import { AuthRoutes } from './AuthRoutes'
+import { EmployeeRoutes } from './EmployeeRoutes'
+import { ManagerRoutes } from './ManagerRoutes'
+import { useAuth } from '../hooks/useAuth'
 
 export function Routes() {
+  const { session, isLoading } = useAuth()
+
   function Route() {
     switch (session?.user.role) {
       case 'employee':
